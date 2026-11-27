@@ -60,10 +60,10 @@ namespace VihangaLochana.Studio
     <td width="50%" valign="top">
       <h3 align="center">🎯 ROC: Rules of Combat</h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/Unity%206-URP-000000?style=flat-square&logo=unity" />
-        <img src="https://img.shields.io/badge/Photon-Fusion%202-00B4D8?style=flat-square" />
-        <img src="https://img.shields.io/badge/CrazyGames-SDK%20v3-7B2CBF?style=flat-square" />
-        <img src="https://img.shields.io/badge/Build-~24MB%20Brotli-16C7A3?style=flat-square" />
+        <img src="https://img.shields.io/badge/Unity-6.0_URP-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity 6 URP" />
+        <img src="https://img.shields.io/badge/Photon-Fusion_2-00B4D8?style=flat-square" alt="Photon Fusion 2" />
+        <img src="https://img.shields.io/badge/CrazyGames-SDK_v3-7B2CBF?style=flat-square" alt="CrazyGames SDK v3" />
+        <img src="https://img.shields.io/badge/Build-~24MB_Brotli-16C7A3?style=flat-square" alt="Build Size" />
       </p>
       <p>
         <strong>3D Tactical Browser Multiplayer FPS</strong> built in Unity 6 (URP) with Photon Fusion 2 Shared Mode (100 CCU) and CrazyGames SDK v3.
@@ -73,12 +73,16 @@ namespace VihangaLochana.Studio
         <li>🛡️ <strong>AAA Combat Feel:</strong> Crouch-aware remote capsule hitboxes, out-of-combat health regen, spawn protection shields &amp; 19-cue combat announcer.</li>
         <li>☁️ <strong>Full Cloud Progression:</strong> 10-tier weapon upgrades (M4, KRISS Vector, Mark23), combat ranks, daily missions &amp; instant room invites.</li>
       </ul>
+      <hr/>
+      <div align="center">
+        <img src="./logo.png" alt="ROC: Rules of Combat Logo" width="290" />
+      </div>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">🦁 <a href="https://github.com/vihangamahagamage/APEX-LION">APEX-LION</a></h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/Genre-Isometric%20Strategy%20%2F%20Tower%20Defense-FFCC22?style=flat-square" />
-        <img src="https://img.shields.io/badge/Engine-Web%20%2F%20JS%20Canvas-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/Genre-Isometric_Strategy_%2F_Tower_Defense-FFCC22?style=flat-square" alt="Genre" />
+        <img src="https://img.shields.io/badge/Engine-Web_%2F_JS_Canvas-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="Engine" />
       </p>
       <p>
         <strong>Historical Isometric Base-Building &amp; Tower Defense Game</strong> inspired by ancient Sri Lankan warfare and kingdom engineering.
@@ -105,12 +109,12 @@ namespace VihangaLochana.Studio
 
 #### 🎮 Game Engines, Graphics & Multiplayer Netcode
 <p>
-  <img src="https://img.shields.io/badge/Unity%206%20(URP)-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity 6" />
-  <img src="https://img.shields.io/badge/C%23%20(.NET)-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Photon%20Fusion%202-00B4D8?style=for-the-badge&logo=photon&logoColor=white" alt="Photon Fusion 2" />
-  <img src="https://img.shields.io/badge/WebGL%20%2F%20IL2CPP-990000?style=for-the-badge&logo=webgl&logoColor=white" alt="WebGL" />
-  <img src="https://img.shields.io/badge/CrazyGames%20SDK%20v3-7B2CBF?style=for-the-badge" alt="CrazyGames SDK" />
-  <img src="https://img.shields.io/badge/Blender%203D-E87D0D?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
+  <img src="https://img.shields.io/badge/Unity_6_(URP)-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity 6" />
+  <img src="https://img.shields.io/badge/C%23_(.NET)-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Photon_Fusion_2-00B4D8?style=for-the-badge&logo=photon&logoColor=white" alt="Photon Fusion 2" />
+  <img src="https://img.shields.io/badge/WebGL_%2F_IL2CPP-990000?style=for-the-badge&logo=webgl&logoColor=white" alt="WebGL" />
+  <img src="https://img.shields.io/badge/CrazyGames_SDK_v3-7B2CBF?style=for-the-badge" alt="CrazyGames SDK" />
+  <img src="https://img.shields.io/badge/Blender_3D-E87D0D?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
 </p>
 
 #### 🌐 Full-Stack Web, Backend & DevOps
@@ -136,5 +140,5 @@ namespace VihangaLochana.Studio
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:112240,100:0B0F19&height=110&section=footer&text= Crafting%20High-Performance%20Multiplayer%20Worlds&fontSize=18&fontColor=C9D1D9&fontAlignY=65" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:112240,100:0B0F19&height=110&section=footer&text=Crafting%20High-Performance%20Multiplayer%20Worlds&fontSize=18&fontColor=C9D1D9&fontAlignY=65" width="100%" alt="Footer" />
 </div>

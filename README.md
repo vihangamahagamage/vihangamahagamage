@@ -1,11 +1,11 @@
 <div align="center">
 
-  <!-- DYNAMIC CYBER-TACTICAL HEADER -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,50:112240,100:00B4D8&height=210&section=header&text=VIHANGA%20LOCHANA&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=%F0%9F%8E%AE%20GAME%20DEVELOPER%20%20%E2%80%A2%20%20MULTIPLAYER%20SYSTEMS%20ENGINEER%20%20%E2%80%A2%20%20UNITY%20%26%20C%23%20ARCHITECT&descSize=15&descAlignY=58&animation=fadeIn" width="100%" alt="Vihanga Lochana Banner" />
+  <!-- DYNAMIC CYBER-TACTICAL HEADER (VERIFIED 200 OK) -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,50:112240,100:00B4D8&height=205&section=header&text=VIHANGA%20LOCHANA&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=GAME%20DEVELOPER%20%7C%20MULTIPLAYER%20SYSTEMS%20ENGINEER%20%7C%20UNITY%20AND%20C-SHARP&descSize=15&descAlignY=58" width="100%" alt="Vihanga Lochana Banner" />
 
   <!-- ANIMATED TYPING SUBTITLE -->
   <a href="https://github.com/vihangamahagamage">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=760&lines=Building+Real-Time+3D+Multiplayer+Games+in+Unity+6+%26+C%23;Authoritative+%26+Shared-Mode+Netcode+with+Photon+Fusion+2;Sub-25MB+High-FPS+WebGL+Builds+%26+Tactical+AI+Combat+Systems;BICT+Undergraduate+%40+University+of+Kelaniya+%7C+Sri+Lanka" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=760&lines=Building+Real-Time+3D+Multiplayer+Games+in+Unity+6+and+C-Sharp;Authoritative+and+Shared-Mode+Netcode+with+Photon+Fusion+2;Sub-25MB+High-FPS+WebGL+Builds+and+Tactical+AI+Combat+Systems;BICT+Undergraduate+@+University+of+Kelaniya+%7C+Sri+Lanka" alt="Typing SVG" />
   </a>
 
   <br/>
@@ -13,12 +13,12 @@
   <!-- SOCIAL & STATUS BADGES -->
   <p>
     <a href="https://www.linkedin.com/in/vihanga-lochana-9b2729338/">
-      <img src="https://img.shields.io/badge/LinkedIn-Vihanga%20Lochana-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-Vihanga_Lochana-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:lochanavihanga7@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+      <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
     </a>
-    <img src="https://img.shields.io/badge/Focus-3D%20Multiplayer%20%26%20WebGL-00B4D8?style=for-the-badge&logo=unity&logoColor=white" alt="Focus" />
+    <img src="https://img.shields.io/badge/Focus-3D_Multiplayer_&_WebGL-00B4D8?style=for-the-badge&logo=unity&logoColor=white" alt="Focus" />
     <img src="https://komarev.com/ghpvc/?username=vihangamahagamage&label=Profile%20Views&color=16C7A3&style=for-the-badge" alt="Profile Views" />
   </p>
 
@@ -73,9 +73,8 @@ namespace VihangaLochana.Studio
         <li>🛡️ <strong>AAA Combat Feel:</strong> Crouch-aware remote capsule hitboxes, out-of-combat health regen, spawn protection shields &amp; 19-cue combat announcer.</li>
         <li>☁️ <strong>Full Cloud Progression:</strong> 10-tier weapon upgrades (M4, KRISS Vector, Mark23), combat ranks, daily missions &amp; instant room invites.</li>
       </ul>
-      <hr/>
       <div align="center">
-        <img src="./logo.png" alt="ROC: Rules of Combat Logo" width="290" />
+        <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:112240,100:0D1117&height=110&text=ROC%20:%20RULES%20OF%20COMBAT&fontSize=28&fontColor=00E5FF&fontAlignY=43&desc=3D%20TACTICAL%20MULTIPLAYER%20WEBGL%20FPS%20%7C%20UNITY%206%20%E2%80%A2%20PHOTON%20FUSION%202&descSize=11&descColor=16C7A3&descAlignY=72&stroke=00E5FF&strokeWidth=1" width="100%" alt="ROC Rules of Combat Banner" />
       </div>
     </td>
     <td width="50%" valign="top">
@@ -134,7 +133,7 @@ namespace VihangaLochana.Studio
 </div>
 
 <div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=vihangamahagamage&bg_color=0D1117&color=00E5FF&line=16C7A3&point=FFCC22&area=true&hide_border=true" alt="Contribution Graph" />
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vihangamahagamage&theme=tokyonight" alt="Contribution Graph" />
 </div>
 
 ---

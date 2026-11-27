@@ -1,46 +1,140 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00d2ff&height=250&section=header&text=Hi%20I'm%20Vihanga%20👋&fontSize=70&animation=fadeIn&fontAlignY=35" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00D2FF&center=true&vCenter=true&width=500&lines=Full-Stack+Engineer;Backend+%26+DevOps;Future+Game+Developer" />
-</p>
+  <!-- DYNAMIC CYBER-TACTICAL HEADER -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,50:112240,100:00B4D8&height=210&section=header&text=VIHANGA%20LOCHANA&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=%F0%9F%8E%AE%20GAME%20DEVELOPER%20%20%E2%80%A2%20%20MULTIPLAYER%20SYSTEMS%20ENGINEER%20%20%E2%80%A2%20%20UNITY%20%26%20C%23%20ARCHITECT&descSize=15&descAlignY=58&animation=fadeIn" width="100%" alt="Vihanga Lochana Banner" />
 
-## 👨‍💻 About Me
-I'm **Vihanga Lochana**, a BICT Undergraduate at the **University of Kelaniya** with a passion for building immersive and impactful digital solutions.
+  <!-- ANIMATED TYPING SUBTITLE -->
+  <a href="https://github.com/vihangamahagamage">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=760&lines=Building+Real-Time+3D+Multiplayer+Games+in+Unity+6+%26+C%23;Authoritative+%26+Shared-Mode+Netcode+with+Photon+Fusion+2;Sub-25MB+High-FPS+WebGL+Builds+%26+Tactical+AI+Combat+Systems;BICT+Undergraduate+%40+University+of+Kelaniya+%7C+Sri+Lanka" alt="Typing SVG" />
+  </a>
 
-- 🔭 **Currently Working on:** Pharmacy Support System (Sri Lanka) & Web-based projects.
-- ⚙️ **Focusing on:** Backend Engineering & DevOps.
-- 🎮 **The Shift:** Transitioning into full-time **Game Development** starting my 3rd year.
-- 🚀 **Learning:** Game Engines, Advanced System Architecture & Cloud Technologies.
-- 🎯 **Goal:** To become a professional **Game Developer**.
----
+  <br/>
 
-## 🛠️ Tech Stack
-| Category | Skills |
-| :--- | :--- |
-| **Languages** | ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat&logo=php&logoColor=white) |
-| **Database** | ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white) |
-| **Tools** | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) |
+  <!-- SOCIAL & STATUS BADGES -->
+  <p>
+    <a href="https://www.linkedin.com/in/vihanga-lochana-9b2729338/">
+      <img src="https://img.shields.io/badge/LinkedIn-Vihanga%20Lochana-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:lochanavihanga7@gmail.com">
+      <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    </a>
+    <img src="https://img.shields.io/badge/Focus-3D%20Multiplayer%20%26%20WebGL-00B4D8?style=for-the-badge&logo=unity&logoColor=white" alt="Focus" />
+    <img src="https://komarev.com/ghpvc/?username=vihangamahagamage&label=Profile%20Views&color=16C7A3&style=for-the-badge" alt="Profile Views" />
+  </p>
 
----
-
-## 📈 Contribution Rhythm
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vihangamahagamage&theme=react-dark&area=true&hide_border=true&bg_color=0d1117&color=00d2ff" width="100%" alt="Vihanga's Activity Graph" />
-</p>
+</div>
 
 ---
 
-## 🌐 Connect with Me
-<p align="left">
-<a href="https://www.linkedin.com/in/vihanga-lochana-982729388/" target="blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:vihangalochana30@gmail.com" target="blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
-<a href="[https://instagram.com/vihangamahagamage](https://www.instagram.com/lochana__mahagamage_?igsh=ajlteHVnaWh1OXRk&utm_source=qr)" target="blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+### 🖥️ Developer Telemetry (`Inspector.cs`)
+
+```csharp
+namespace VihangaLochana.Studio
+{
+    public sealed class DeveloperProfile
+    {
+        public string Name          => "Vihanga Lochana";
+        public string Role          => "Game Developer & Multiplayer Systems Engineer";
+        public string Education     => "BICT (Hons) Undergraduate @ University of Kelaniya";
+        public string Location      => "Gampaha, Sri Lanka 🇱🇰";
+
+        public string[] CorePillars => new[]
+        {
+            "Real-Time Multiplayer FPS Architecture (Photon Fusion 2 / Lag-Resilient Hitboxes)",
+            "Ultra-Optimized WebGL & IL2CPP Pipelines (Brotli, Zero-GC Runtime, 60+ FPS)",
+            "Tactical AI Bot State Machines, Procedural IK & Spatial Combat Audio",
+            "Backend Engineering, Dedicated Game Servers & Cloud Persistence"
+        };
+
+        public string CurrentTitle  => "ROC: Rules of Combat (3D Tactical Multiplayer WebGL FPS)";
+    }
+}
+```
+
+---
+
+### 🎮 Featured Game Projects & Architecture
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🎯 ROC: Rules of Combat</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Unity%206-URP-000000?style=flat-square&logo=unity" />
+        <img src="https://img.shields.io/badge/Photon-Fusion%202-00B4D8?style=flat-square" />
+        <img src="https://img.shields.io/badge/CrazyGames-SDK%20v3-7B2CBF?style=flat-square" />
+        <img src="https://img.shields.io/badge/Build-~24MB%20Brotli-16C7A3?style=flat-square" />
+      </p>
+      <p>
+        <strong>3D Tactical Browser Multiplayer FPS</strong> built in Unity 6 (URP) with Photon Fusion 2 Shared Mode (100 CCU) and CrazyGames SDK v3.
+      </p>
+      <ul>
+        <li>⚡ <strong>Hybrid Multiplayer + Zero-CCU Bots:</strong> Instant 10-player TDM &amp; FFA lobbies with authoritative tactical AI backfill.</li>
+        <li>🛡️ <strong>AAA Combat Feel:</strong> Crouch-aware remote capsule hitboxes, out-of-combat health regen, spawn protection shields &amp; 19-cue combat announcer.</li>
+        <li>☁️ <strong>Full Cloud Progression:</strong> 10-tier weapon upgrades (M4, KRISS Vector, Mark23), combat ranks, daily missions &amp; instant room invites.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🦁 <a href="https://github.com/vihangamahagamage/APEX-LION">APEX-LION</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Genre-Isometric%20Strategy%20%2F%20Tower%20Defense-FFCC22?style=flat-square" />
+        <img src="https://img.shields.io/badge/Engine-Web%20%2F%20JS%20Canvas-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      </p>
+      <p>
+        <strong>Historical Isometric Base-Building &amp; Tower Defense Game</strong> inspired by ancient Sri Lankan warfare and kingdom engineering.
+      </p>
+      <ul>
+        <li>🏰 <strong>Kingdom Economy:</strong> Resource harvesting (Gold &amp; Rice), fortification upgrades, and tactical troop training.</li>
+        <li>⚔️ <strong>Wave Defense AI:</strong> Dynamic siege pathfinding and strategic royal citadel defense mechanics.</li>
+      </ul>
+      <hr/>
+      <h4 align="center">🕹️ Other Game &amp; Server Engineering</h4>
+      <ul>
+        <li><strong>War-Bob (C# / Unity):</strong> Action combat mechanics &amp; character controller prototyping.</li>
+        <li><strong><a href="https://github.com/vihangamahagamage/desert-game-server">desert-game-server</a>:</strong> Dedicated Linux shell automation &amp; multiplayer game server deployment.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛠️ Game Dev & Engineering Arsenal
+
+<div align="center">
+
+#### 🎮 Game Engines, Graphics & Multiplayer Netcode
+<p>
+  <img src="https://img.shields.io/badge/Unity%206%20(URP)-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity 6" />
+  <img src="https://img.shields.io/badge/C%23%20(.NET)-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Photon%20Fusion%202-00B4D8?style=for-the-badge&logo=photon&logoColor=white" alt="Photon Fusion 2" />
+  <img src="https://img.shields.io/badge/WebGL%20%2F%20IL2CPP-990000?style=for-the-badge&logo=webgl&logoColor=white" alt="WebGL" />
+  <img src="https://img.shields.io/badge/CrazyGames%20SDK%20v3-7B2CBF?style=for-the-badge" alt="CrazyGames SDK" />
+  <img src="https://img.shields.io/badge/Blender%203D-E87D0D?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
 </p>
 
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=vihangamahagamage&color=00d2ff&style=flat-square&label=Profile+Views" align="center" />
+#### 🌐 Full-Stack Web, Backend & DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,unity,js,ts,html,css,php,mysql,nodejs,git,github,linux,docker,vscode,visualstudio&perline=15" alt="Tech Icons" />
 </p>
+
+</div>
+
+---
+
+### 📊 GitHub Telemetry & Contribution Rhythm
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vihangamahagamage&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=16C7A3&text_color=C9D1D9&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=vihangamahagamage&theme=tokyonight&hide_border=true&background=0D1117&stroke=1F2937&ring=00E5FF&fire=FFCC22&currStreakLabel=00E5FF" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=vihangamahagamage&bg_color=0D1117&color=00E5FF&line=16C7A3&point=FFCC22&area=true&hide_border=true" alt="Contribution Graph" />
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:112240,100:0B0F19&height=110&section=footer&text= Crafting%20High-Performance%20Multiplayer%20Worlds&fontSize=18&fontColor=C9D1D9&fontAlignY=65" width="100%" alt="Footer" />
+</div>
